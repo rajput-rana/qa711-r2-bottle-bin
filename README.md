@@ -23,3 +23,4 @@ QA 711 round 2: save 1 (provision)
 QA 711 round 2: save 2 (after pull)
 QA 711 round 2: pulled while the question waited (HITL-01)
 QA 711 R2: BUILD-04 retest via pull build (web cluster has #1003) nmn
+QA 1229: GitHub edit during an open editor
